@@ -59,7 +59,7 @@ Discover Informatics</autocolor></a>;
 Discover Computing</autocolor></a>;<br>
 
 <a href="https://wires.onlinelibrary.wiley.com/journal/19424795"><autocolor>
-WIREs Data Mining and Knowledge Discovery</autocolor></a>
+WIREs Data Mining and Knowledge Discovery</autocolor></a>;
 <a href="#"><autocolor>SoftwareX</autocolor></a>; <br>
 
 
@@ -75,7 +75,7 @@ Clinica Chimica Acta</autocolor></a>;<br>
 <strong>Education Technology:</strong><br>
 
 <span style="display:block; padding-left:18px;">
-<a href="https://ieee-edusociety.org/publication/about-publications/tlt"><autocolor>IEEE Transactions on Learning Technologies (TLT)</autocolor></a>
+<a href="https://ieee-edusociety.org/publication/about-publications/tlt"><autocolor>IEEE Transactions on Learning Technologies (TLT)</autocolor></a>;
 <a href="https://www.sciencedirect.com/journal/computers-and-education"><autocolor>Computers & Education</autocolor></a>; <br>
 
 <a href="https://www.iospress.com/catalog/journals/international-journal-of-artificial-intelligence-in-education"><autocolor>International Journal of Artificial Intelligence in Education (IJAIED)</autocolor></a>;<br>
