@@ -18,8 +18,7 @@
 
 <h4 style="margin:0 10px 0;">Policy Consultation</h4>
 <ul style="margin:0 0 5px;">
-  <li>Co-authored, with Linas Vastakas, a response to the European Data Protection Board's public consultation on <a href="https://www.edpb.europa.eu/public-consultations/guidelines-022026-on-anonymisation_en"><autocolor>Guidelines 02/2026 on Anonymisation</autocolor></a>, 2026.</li>
-</ul>
+<li>Co-authored, with Linas Vastakas, <a href="https://www.edpb.europa.eu/system/files/consultation_feedback/1732/feedback_1732_three-comments-on-edpb-guidelines.pdf"><autocolor>Comments on EDPB Guidelines 02/2026 on Anonymisation: synthetic data, generative models and the evidence required to demonstrate anonymity</autocolor></a>, 2026.</li>
 
 <h4 style="margin:0 10px 0;">
 Journal Reviewer
