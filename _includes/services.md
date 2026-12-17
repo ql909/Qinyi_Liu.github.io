@@ -12,6 +12,9 @@
 
 <h4 style="margin:0 10px 0;">Organization Committee Member</h4>
 <ul style="margin:0 0 5px;">
+  \textit{Publicity Chair}, 
+\href{https://www.aied-conference.org/2027/organization/organizing-committee}
+{International Conference on Artificial Intelligence in Education (AIED 2027)}, 2027
   <li><autocolor>Society for Learning Analytics Research Graduate Student Special Interest Group</autocolor>, 2024</li>
   <li><autocolor>Symposium: Towards a Fairer Future of Education: Algorithmic Inequality and Learning Analytics</autocolor>, 2023</li>
 </ul>
@@ -89,6 +92,13 @@
 <a href="#"><autocolor>Frontiers in Education</autocolor></a>;
 <a href="#"><autocolor>International Journal of Emerging Technologies in Learning (iJET)</autocolor></a>.
 
+{\sl Conference Reviewer}
+
+\href{https://www.solaresearch.org/events/lak/}{ACM Conference on Learning Analytics and Knowledge (LAK)} (2024--2027); 
+\href{https://www.aied-conference.org/}{International Conference on Artificial Intelligence in Education (AIED)} (2025--2027); 
+\href{https://icmi.acm.org/}{ACM International Conference on Multimodal Interaction (ICMI)} (2025--2026); 
+\href{https://www.mindtrek.org/}{Mindtrek Conference}; 
+NeurIPS Workshop on Generative AI for Education.
 </span>
 </p>
 
