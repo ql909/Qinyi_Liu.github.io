@@ -29,7 +29,7 @@
 
 <h4 style="margin:0 10px 0;">
   Journal Reviewer
-  <span style="font-weight:normal;">(31 international journals)</span>
+  <span style="font-weight:normal;">(32 international journals)</span>
 </h4>
 
 <p style="margin:0 10px 8px; line-height:1.6;">
@@ -84,6 +84,7 @@
 <a href="#"><autocolor>British Journal of Educational Technology (BJET)</autocolor></a>;
 <a href="https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence"><autocolor>Computers &amp; Education: Artificial Intelligence</autocolor></a>;<br>
 
+<a href="https://www.nature.com/npjscilearn/"><autocolor>npj Science of Learning</autocolor></a>;
 <a href="https://www.learning-analytics.info/index.php/JLA"><autocolor>Journal of Learning Analytics (JLA)</autocolor></a>;
 <a href="#"><autocolor>Frontiers in Education</autocolor></a>;
 <a href="#"><autocolor>International Journal of Emerging Technologies in Learning (iJET)</autocolor></a>.
