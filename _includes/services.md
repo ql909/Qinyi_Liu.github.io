@@ -92,13 +92,16 @@
 <a href="#"><autocolor>Frontiers in Education</autocolor></a>;
 <a href="#"><autocolor>International Journal of Emerging Technologies in Learning (iJET)</autocolor></a>.
 
-{\sl Conference Reviewer}
 
-\href{https://www.solaresearch.org/events/lak/}{ACM Conference on Learning Analytics and Knowledge (LAK)} (2024--2027); 
-\href{https://www.aied-conference.org/}{International Conference on Artificial Intelligence in Education (AIED)} (2025--2027); 
-\href{https://icmi.acm.org/}{ACM International Conference on Multimodal Interaction (ICMI)} (2025--2026); 
-\href{https://www.mindtrek.org/}{Mindtrek Conference}; 
-NeurIPS Workshop on Generative AI for Education.
+<h4 style="margin:0 10px 0;">Conference Reviewer</h4>
+<ul style="margin:0 0 5px;">
+  <li><a href="https://www.ijcai.org/"><autocolor>International Joint Conference on Artificial Intelligence (IJCAI) (2027) </autocolor></a></li>
+  <li><a href="https://www.solaresearch.org/events/lak/"><autocolor>ACM Conference on Learning Analytics and Knowledge (LAK)</autocolor></a> (2024–2027)</li>
+  <li><a href="https://www.aied-conference.org/"><autocolor>International Conference on Artificial Intelligence in Education (AIED)</autocolor></a> (2025–2027)</li>
+  <li><a href="https://icmi.acm.org/"><autocolor>ACM International Conference on Multimodal Interaction (ICMI)</autocolor></a> (2025–2026)</li>
+  <li><a href="https://www.mindtrek.org/"><autocolor>Mindtrek Conference</autocolor></a></li>
+  <li>NeurIPS Workshop on Generative AI for Education</li>
+</ul>
 </span>
 </p>
 
